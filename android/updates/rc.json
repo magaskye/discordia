@@ -8,12 +8,12 @@
   },
   "android": {
     "available": true,
-    "versionName": "1.0.3-rc.30.0",
-    "versionCode": 21,
+    "versionName": "1.0.3-rc.30.1",
+    "versionCode": 22,
     "applicationId": "br.discordia.mobile",
-    "downloadUrl": "https://github.com/magaskye/discordia/releases/download/android-v1.0.3-rc.30.0/Discordia-Mobile-1.0.3-rc.30.0.apk",
-    "sha256": "cd7e665f4b76fc2f86b00073930ca53775b3827eed07a1cbc55b5c47ab63bd58",
-    "sizeBytes": 53609343,
+    "downloadUrl": "https://github.com/magaskye/discordia/releases/download/android-v1.0.3-rc.30.1/Discordia-Mobile-1.0.3-rc.30.1.apk",
+    "sha256": "b066b7b280888f865c90d5ff23413605dcba0dca25b3484ead1bae35e4692ffb",
+    "sizeBytes": 53621631,
     "signerSha256": "fc5af7ccfd8f28acc8d3c79b1651cac67f7897386ff27768cfcb2bc3e4a23ac5"
   },
   "notes": "Android APK release assinado, SHA-256 e URL verificados. Windows permanece independente."
